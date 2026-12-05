@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>mod-menu-palworld-2026</AssemblyName>
+  </PropertyGroup>
+</Project>
+# page-ad64-a701a8
