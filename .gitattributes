@@ -1,0 +1,6 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.cs linguist-language=csharp linguist-detectable=true
+*.go linguist-language=Go linguist-detectable=true
+*.java linguist-language=Java linguist-detectable=true
+# page-ad64-a701a8
